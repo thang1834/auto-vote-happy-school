@@ -205,10 +205,10 @@ const CONFIG = {
 
 ## 📄 Giấy Phép (License)
 
-Dự án này được phân phối dưới giấy phép **MIT License**. Xem chi tiết tại tệp [LICENSE](./LICENSE).
+Dự án này được phân phối dưới giấy phép **MITNC-1.0** (source-available, not OSI-approved; earlier releases keep old license). Xem chi tiết tại tệp [LICENSE](./LICENSE).
 
 ```text
-MIT License
+MIT No Anthropic License (MITNC-1.0)
 Copyright (c) 2026 thang1834 (https://github.com/thang1834)
 ```
 
